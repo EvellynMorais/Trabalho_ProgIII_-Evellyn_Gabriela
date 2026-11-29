@@ -6,15 +6,24 @@
 
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
-    background: #121212;
-    color: #eee;
+    background: #F2E7ED;
+    color: #ffffff;
     min-height: 100vh;
 }
 
 header {
-    padding: 16px 24px;
-    background: #1db95422;
-    border-bottom: 2px solid #1db954;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 20px;
+    background: #F5BEDB;
+    border-bottom: 2px solid #FF7AB3;
+}
+
+header img{
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
 }
 
 main {
@@ -25,15 +34,15 @@ main {
 }
 
 #playlist {
-    width: 280px;
-    background: #1e1e1e;
+    width: 300px;
+    background: #b6daee;
     border-radius: 12px;
     padding: 16px;
 }
 
 #playlist h2 {
     font-size: 1rem;
-    color: #1db954;
+    color: #DD4B78;
     margin-bottom: 8px;
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -47,25 +56,29 @@ main {
 }
 
 #playlist li:hover {
-    background: #1db95433;
+    background: #1F81B6;
 }
 
 #palco {
     flex: 1;
     text-align: center;
     padding: 40px 20px;
-    background: #1e1e1e;
+    background: #b6daee;
     border-radius: 12px;
 }
 
+#nomeMusica {
+    color: #1F81B6;
+    margin-top: 4px;
+}
 #artista {
-    color: #aaa;
+    color: #1F81B6;
     margin-top: 4px;
 }
 
 #tag {
     margin-top: 24px;
-    color: #1db954;
+    color: #DD4B78;
     text-transform: uppercase;
     letter-spacing: 2px;
     font-size: 0.85rem;
@@ -77,10 +90,11 @@ main {
     min-height: 4.5rem;
     /* as letras vêm com \n — pre-line transforma em quebra de linha real */
     white-space: pre-line;
+    color: #1F81B6;
 }
 
 #contador {
-    color: #888;
+    color: #DD4B78;
     margin-bottom: 20px;
 }
 
@@ -89,13 +103,13 @@ main {
     padding: 12px 32px;
     border: none;
     border-radius: 24px;
-    background: #1db954;
-    color: #000;
+    background: #DD4B78;
+    color: #ffb0d2;
     cursor: pointer;
 }
 
 #btnTocar:disabled {
-    background: #555;
-    color: #999;
+    background: #ff7ab4ab;
+    color: #ffffff;
     cursor: not-allowed;
 }
