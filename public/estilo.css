@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -20,24 +21,76 @@ header {
     border-bottom: 2px solid #FF7AB3;
 }
 
-header img{
+header img {
     width: 150px;
     height: 150px;
     object-fit: contain;
 }
 
+/* Organização principal */
 main {
-    display: flex;
+    display: grid;
+    grid-template-columns: 350px minmax(0, 1fr);
+    grid-template-rows: auto auto;
     gap: 24px;
     padding: 24px;
-    align-items: flex-start;
+    align-items: start;
 }
 
+/* Cadastro e playlist na coluna esquerda */
+#formulario-musica {
+    grid-column: 1;
+    grid-row: 1;
+    width: 400px;
+    margin: 0;
+    padding: 24px;
+    border-radius: 15px;
+    background: #f8d2df;
+}
+
+#formulario-musica h2 {
+    margin-bottom: 20px;
+}
+
+#formMusica {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#formMusica input {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+#formMusica button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #e79cbc;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#formMusica button:hover {
+    opacity: 0.85;
+}
+
+#mensagemCadastro {
+    margin-top: 15px;
+}
+
+/* Playlist */
 #playlist {
+    grid-column: 1;
+    grid-row: 2;
     width: 400px;
     background: #b6daee;
     border-radius: 12px;
     padding: 16px;
+    margin-top: 0;
 }
 
 #playlist h2 {
@@ -59,18 +112,24 @@ main {
     background: #1F81B6;
 }
 
+/* Palco */
 #palco {
-    flex: 1;
+    grid-column: 2;
+    grid-row: 1;
+    width: 1350px;
     text-align: center;
     padding: 40px 20px;
     background: #b6daee;
     border-radius: 12px;
+    min-height: 350px;
+    margin-left: 50px;
 }
 
 #nomeMusica {
     color: #1F81B6;
     margin-top: 4px;
 }
+
 #artista {
     color: #1F81B6;
     margin-top: 4px;
@@ -88,7 +147,6 @@ main {
     font-size: 1.6rem;
     margin: 16px 0;
     min-height: 4.5rem;
-    /* as letras vêm com \n — pre-line transforma em quebra de linha real */
     white-space: pre-line;
     color: #1F81B6;
 }

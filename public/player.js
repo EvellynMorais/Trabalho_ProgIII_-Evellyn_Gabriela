@@ -122,6 +122,69 @@ async function tocar() {
     }
 }
 
+
+const formMusica = document.getElementById('formMusica');
+
+formMusica.addEventListener('submit', async (event) => {
+    event.preventDefault();
+
+    const mensagem = document.getElementById('mensagemCadastro');
+
+    // Busca os campos dentro do formulário, evitando conflito
+    // com os elementos do palco que possuem IDs semelhantes.
+    const nome = formMusica.querySelector('#nomeMusica').value.trim();
+    const artista = formMusica.querySelector('#nomeArtista').value.trim();
+
+    // Recolhe todas as partes adicionadas no formulário
+    const partes = Array.from(
+        formMusica.querySelectorAll('.parte-formulario')
+    ).map((elemento, indice) => ({
+        ordem: indice + 1,
+        tag: elemento.querySelector('.tagParte').value.trim(),
+        letra: elemento.querySelector('.letraParte').value.trim(),
+        tempoEspera: Number(elemento.querySelector('.tempoParte').value)
+    }));
+
+    // Verifica se existe pelo menos uma parte
+    if (partes.length === 0) {
+        mensagem.textContent = 'Adicione pelo menos uma parte à música.';
+        return;
+    }
+
+    try {
+        const resposta = await fetch('/api/musicas', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                nome,
+                artista,
+                partes
+            })
+        });
+
+        const dados = await resposta.json();
+
+        if (!resposta.ok) {
+            throw new Error(dados.erro || 'Erro ao cadastrar música.');
+        }
+
+        mensagem.textContent = 'Música cadastrada com sucesso!';
+
+        // Atualiza a playlist com os dados do servidor
+        await carregarPlaylist();
+
+        // Limpa o formulário
+        formMusica.reset();
+
+    } catch (erro) {
+        mensagem.textContent = erro.message;
+        console.error('Erro no cadastro:', erro);
+    }
+});
+
+
 // Evento do botão
 btnTocar.addEventListener('click', tocar);
 

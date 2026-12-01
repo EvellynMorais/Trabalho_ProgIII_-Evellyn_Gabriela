@@ -13,6 +13,77 @@
     </header>
 
     <main>
+
+    
+    <section id="formulario-musica">
+        <h2>Adicionar música</h2>
+
+        <form id="formMusica">
+
+            <label for="nomeMusica">Nome da música:</label>
+            <input
+                type="text"
+                id="nomeMusica"
+                placeholder="Nome da música"
+                required
+            >
+
+            <label for="nomeArtista">Artista:</label>
+            <input
+                type="text"
+                id="nomeArtista"
+                placeholder="Nome do artista"
+                required
+            >
+
+            <h3>Partes da música</h3>
+
+            <div id="partesFormulario">
+
+                <div class="parte-formulario">
+
+                    <label>Tag:</label>
+                    <input
+                        type="text"
+                        class="tagParte"
+                        placeholder="Ex: Verso 1"
+                        required
+                    >
+
+                    <label>Letra:</label>
+                    <textarea
+                        class="letraParte"
+                        placeholder="Digite a letra desta parte"
+                        required
+                    ></textarea>
+
+                    <label>Tempo (ms):</label>
+                    <input
+                        type="number"
+                        class="tempoParte"
+                        value="5000"
+                        min="0"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+            <button type="button" id="btnAdicionarParte">
+                + Adicionar outra parte
+            </button>
+
+            <button type="submit">
+                Cadastrar música
+            </button>
+
+        </form>
+
+        <p id="mensagemCadastro"></p>
+    </section>
+
+
         <aside id="playlist">
             <h2>Músicas</h2>
             <ul id="listaMusicas"></ul>
