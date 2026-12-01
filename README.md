@@ -216,10 +216,6 @@ http://localhost:3000
 
 https://github.com/EvellynMorais/Trabalho_ProgIII_-Evellyn_Gabriela
 
-**Aplicação online:**
-
-> Inserir aqui o link da aplicação no Render, quando o deploy estiver funcionando.
-
 ---
 
 ## 📚 Objetivos acadêmicos
