@@ -19,7 +19,6 @@
         <h2>Adicionar música</h2>
 
         <form id="formMusica">
-
             <label for="nomeMusica">Nome da música:</label>
             <input
                 type="text"
@@ -27,7 +26,6 @@
                 placeholder="Nome da música"
                 required
             >
-
             <label for="nomeArtista">Artista:</label>
             <input
                 type="text"
@@ -35,27 +33,23 @@
                 placeholder="Nome do artista"
                 required
             >
-
             <h3>Partes da música</h3>
-
             <div id="partesFormulario">
-
                 <div class="parte-formulario">
-
                     <label>Tag:</label>
                     <input
                         type="text"
                         class="tagParte"
                         placeholder="Ex: Verso 1"
                         required
-                    >
+                    ><br>
 
                     <label>Letra:</label>
                     <textarea
                         class="letraParte"
                         placeholder="Digite a letra desta parte"
                         required
-                    ></textarea>
+                    ></textarea><br>
 
                     <label>Tempo (ms):</label>
                     <input
@@ -65,9 +59,7 @@
                         min="0"
                         required
                     >
-
                 </div>
-
             </div>
 
             <button type="button" id="btnAdicionarParte">
