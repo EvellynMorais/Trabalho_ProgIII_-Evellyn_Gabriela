@@ -21,8 +21,8 @@ header {
 }
 
 header img{
-    width: 200px;
-    height: 200px;
+    width: 150px;
+    height: 150px;
     object-fit: contain;
 }
 
@@ -34,7 +34,7 @@ main {
 }
 
 #playlist {
-    width: 300px;
+    width: 400px;
     background: #b6daee;
     border-radius: 12px;
     padding: 16px;
