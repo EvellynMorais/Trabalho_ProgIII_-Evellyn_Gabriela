@@ -132,7 +132,7 @@ formMusica.addEventListener('submit', async (event) => {
 
     // Busca os campos dentro do formulário, evitando conflito
     // com os elementos do palco que possuem IDs semelhantes.
-    const nome = formMusica.querySelector('#nomeMusica').value.trim();
+    const nome = formMusica.querySelector('#nomeMusicaCad').value.trim();
     const artista = formMusica.querySelector('#nomeArtista').value.trim();
 
     // Recolhe todas as partes adicionadas no formulário
